@@ -2,7 +2,7 @@
 
 **Source:** *Lettres de mademoiselle Aïssé à madame Calandrini*, 1878 ed., Seconde partie, Lettre XVIII, pp. 104–109. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). No date is printed.
 
-**Checking:** pp. 104 and 105 compared with the page images (they match the OCR). Pp. 106–109 translated from the OCR only. An edited published text.
+**Checking:** pp. 104 and 105 compared with the page images (they match the OCR). Pp. 106–109 were then also compared with the page images: no errors found. All of pp. 104–109 are image-checked. An edited published text.
 
 **Why it is here:** the first half is Aïssé's complaint that Mme Calandrini has made her too exacting about other people ("you have made me so difficult that I am always angry"): fairness, and the gap between people's professed virtues and their conduct. The second half is entertainment she offers "to amuse you a little".
 
@@ -25,4 +25,4 @@ Here is the other story: there is a man who lives in the neighbourhood of the qu
 - **The lieutenants of police.** The letter names d'Argenson (Marc-René, lieutenant until 1718) for the first marriage and Hérault (from 1725) for the second, which fits the story's "some years". The cardinal is Fleury. I have not checked these identifications beyond the letter's own names.
 - **Date.** None printed and none inferable beyond: after 1725 (Hérault, Fleury) and before the 1728–30 run of neighbouring letters. The editor's dates in this stretch are unreliable (see 011).
 - **Anecdote 1: "a taste for the sacrament"** is Aïssé's ironic phrase for a taste for marriage. "Sœur grise" = a Sister of Charity.
-- **Text.** The printed text has "bagatalles" for *bagatelles*; I read it as a misprint.
+- **Text.** The printed text has "bagatalles" for *bagatelles*; I read it as a misprint (confirmed on the p. 106 image). The p. 109 image also shows a misprint "H. Hérault" for M. Hérault.

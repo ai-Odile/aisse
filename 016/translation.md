@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXII, pp. 118–121. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed heading: "De Pont-de-Veyle, 1729."
 
-**Checking:** p.120 compared with the image (matches the OCR); pp.118, 119, 121 OCR only. Date is the editor's.
+**Checking:** p.120 compared with the image (matches the OCR); pp.118, 119 and 121 were then also compared with the images: no errors found. All four pages (118-121) are image-checked. Date is the editor's.
 
 **Why it is here:** the grievance in miniature: a household that pays her coach fare and begrudges her letters, and a guardian who is anxious about her health yet is "often disobliging". She notes the contradiction without resolving it.
 

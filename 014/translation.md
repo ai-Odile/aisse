@@ -2,7 +2,7 @@
 
 **Source:** *Lettres de mademoiselle Aïssé à madame Calandrini*, 1878 ed., Seconde partie, Lettre XX, pp. 113–114. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed heading: "De Pont-de-Veyle, 1729."
 
-**Checking:** p.113 compared with the image; p.114 OCR only. One OCR slip: "pareils" for *parens* (relations), corrected from the image. Date is the editor's (see 011).
+**Checking:** p.113 compared with the image; p.114 also compared with the image (matches; no correction). Both pages are image-checked. One OCR slip: "pareils" for *parens* (relations), corrected from the image. Date is the editor's (see 011).
 
 **Why it is here:** a short, plain letter; the quarrel in it is not Aïssé's but her friend's daughter's: a separated wife, and a husband whose regard, Aïssé says bitterly, would be greater if she came home rich.
 

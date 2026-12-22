@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXI, pp. 114–117. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed heading: "De Pont-de-Veyle, 1729."
 
-**Checking:** p.116 compared with the image (the italic quotations match the OCR, including "Silvie"); pp.114, 115, 117 OCR only. Date is the editor's.
+**Checking:** p.116 compared with the image (the italic quotations match the OCR, including "Silvie"); pp.114, 115 and 117 were then also compared with the images: no errors found. All four pages (114-117) are image-checked. Date is the editor's.
 
 **Why it is here:** this is the letter where the unfairness is hers: she is being asked by a friend she reveres to give up the man she loves, and says so in terms close to the letters' later grievances. It also quotes the chevalier's own words, his voice, quoted at second hand (I have not checked whether other letters quote him).
 

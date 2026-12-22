@@ -2,7 +2,7 @@
 
 **Source:** Notes to Sainte-Beuve's Notice in *Lettres de Mademoiselle Aïssé*, 1853 Dentu ed. (archive.org `lettresdemademoi00assc`; Notes pp. 63–67 and 79–80; Notes leaf n = printed page + 11). The notes are Ravenel's (the editor's, not Sainte-Beuve's), keyed to letters in the Notice. Continues my 034 (notes E–M). With this, notes A–O of the volume are all translated.
 
-**Checking:** **OCR only**; I have not compared any of this note text against page images. I quote names as the OCR prints them.
+**Checking:** all of it compared with the page images (pp. 63–67 and 79–80), line by line. I found no errors in the translation; names, dates and figures (October 1712, 21 December 1700, 10 August 1777, February 1827, 1787/1788) all match the print.
 
 **Reading note:** short, dry, and useful. I have not seen the places in the Notice where A, C and D are called; for A I give only what the note itself says, so the ode's text and exactly what was alleged are not here.
 

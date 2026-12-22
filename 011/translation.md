@@ -4,7 +4,7 @@
 
 **Date:** the editor's own note (p. 96, notes section) says the printed date 1729 is "evidently false", since Lecouvreur died on 20 March 1730. The letter must be from spring 1730 or later. I follow the editor and have not dated it further.
 
-**Checking:** pp. 96 and 103 compared with the page images. The OCR had dropped the ornamental initial of p. 96: the letter opens "Je boude", not "il boude". The OCR's other small errors ("Ta", "Ton" for "l'") are print noise. Pp. 97–102 translated from the OCR only, not compared image by image. An edited published text.
+**Checking:** pp. 96 and 103 compared with the page images. The OCR had dropped the ornamental initial of p. 96: the letter opens "Je boude", not "il boude". The OCR's other small errors ("Ta", "Ton" for "l'") are print noise. Pp. 97–102 were later also compared with the page images (second pass): no errors found, the translation matches the print. All pages 96–103 are now image-checked. An edited published text.
 
 **Why it is here:** two things. First, the opening is a small quarrel by post: Mme Calandrini has accused Aïssé of not loving her, and Aïssé sulks, delays writing "to punish you", realises she punished only herself, and protests her love at length. It is the same shape as the women of the Quarrel dossier, in miniature. Second, a famous piece of gossip: the poisoning of the actress Adrienne Lecouvreur, told by someone who was in the theatre on her last night, though by her own account the story comes from a friend of the actress.
 
@@ -33,4 +33,5 @@ Some time after, la Lecouvreur was taken ill in the middle of a play which could
 - **"Lettre de cachet"** left in French: a royal order of arrest without trial.
 - **"Elle finit comme une chandelle"** I render "went out like a candle", literally.
 - **Opening.** "Je boude de votre dernière lettre" is the first sulking Aïssé admits. Compare her own rule in 010 for cutting off du Deffand: conduct. Here the injury is only that she has been doubted.
-- **Not done:** pp. 97–102 not compared with the images; the Bouillon story is not cross-checked against any other source.
+- **Image check of pp. 97–102:** done, no corrections needed.
+- **Not done:** the Bouillon story is not cross-checked against any other source.

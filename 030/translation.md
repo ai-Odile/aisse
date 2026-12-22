@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, "Lettre du chevalier à mademoiselle Aïssé", pp. 163–165 (printed between Lettres XXXV and XXXVI). Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). No date, no place. It is the answer to the letter she mentions in 029, the one she says she sent a copy of.
 
-**Checking:** pp.164 and 165 compared with the images (match the OCR). p.163 (first paragraph) OCR only.
+**Checking:** pp.163 (first paragraph), 164 and 165 all compared with the images; no corrections needed.
 
 **Why it is here:** it is the only text in the book in his own voice, and it is his answer to being given up.
 

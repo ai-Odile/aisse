@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXXV, pp. 161–163, followed by the chevalier's letter to her, pp. 163–165 (the printed text of his letter runs on past where I stopped: I translate only the part below). Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed date "Paris, 1733". Addressee Mme Calandrini.
 
-**Checking:** p.162 checked against the image (matches the OCR). Rest OCR only.
+**Checking:** pp.161, 162 and 163 (the part translated here) all compared with the page images; no corrections needed.
 
 **Why it is here:** the book's first sight of Mme du Deffand in the thick of it: she offers her own confessor, "without knowing my way of thinking."
 

@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXXIII, pp. 158–159. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed date "Paris, 1732"; it follows 026 (November). Addressee Mme Calandrini.
 
-**Checking:** OCR only; I did not compare the images for this piece.
+**Checking:** the page images for pp.158 and 159 were viewed and compared with the whole English text (the opening of the letter, on p.157, was also viewed). No corrections needed.
 
 **Why it is here:** the turning point of the whole correspondence. She has resolved to give up her relation with the chevalier, or says so, and lists why she will do it quietly.
 

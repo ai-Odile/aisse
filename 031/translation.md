@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXXVI, pp. 165–167. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed date "De Paris, 1733". Addressee Mme Calandrini (implied).
 
-**Checking:** the opening on p.165 compared with the image; the rest OCR only.
+**Checking:** pp.165, 166 and 167 all compared with the images; no corrections needed.
 
 ## Translation: Aïssé
 

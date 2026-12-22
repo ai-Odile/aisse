@@ -2,7 +2,7 @@
 
 **Source:** 1853 Paris ed. (5th ed., E. Dentu, ed. J. Ravenel, Notice by Sainte-Beuve; archive.org `lettresdemademoi00assc`), "Notes" lettered (A)–(O), pp. 63–80, after Sainte-Beuve's Notice. Printed page images: for these pages leaf n = printed page + 11 (pp.77–78 were compared; elsewhere in the volume the offset is +13). I did **not** translate the letters from the Notice itself (Sainte-Beuve's essay), only the documents quoted in the notes, and I leave out (A)–(D) (a denial by the poet J.-B. Rousseau of an ode aimed at Mme de Ferriol; Charles-Augustin d'Argental's baptism; a note on the name "Aïssé"; a note on "the Greek girl" of Prévost's novel).
 
-**Checking:** page images compared for p.77 (end of K, start of L) and p.78 (rest of L). **Everything else is OCR only**: baptism and burial records, Ferriol's dispatch, Villars's letter, and the notes' prose were not compared with images. Where an OCR reading looked doubtful I say so.
+**Checking:** all of pp. 67–79 compared with the page images (pp. 77–78 in the first pass; pp. 67–76 and 79 in a second pass). Three real errors found and corrected (see below): the year of the ratafia verses (H), the page of the *Journal de Paris* (G), and two slips in M. The OCR-based caveats I wrote earlier about "Du U mars" etc. are now resolved by the images.
 
 These are the editor's transcriptions of archive entries and of family letters; I have seen none of the originals. The unpublished letters (K, M) are said to come from the Bonneval family.
 
@@ -42,7 +42,7 @@ The editor wanted to be sure that Ferriol never left Constantinople between 1699
 
 The editor's conclusion: when Ferriol came back to France in the summer of 1711, aged sixty-four, he "had already been struck with apoplexy, and gravely enough to be reputed mad and under interdiction for some time: his recall followed at once. Even when he was cured, he remained always a somewhat singular old man, having kept certain amorous tics, but, all in all, of little consequence."
 
-## G. A letter to the *Journal de Paris*, 22 October 1787 (printed 28 November 1787, p.1454): "Villars"
+## G. A letter to the *Journal de Paris*, 22 October 1787 (printed 28 November 1787, p.1434): "Villars"
 
 "To the authors of the *Journal de Paris*. Paris, 22 October 1787.
 
@@ -50,20 +50,20 @@ The editor's conclusion: when Ferriol came back to France in the summer of 1711,
 
 "I shall add only one word, gentlemen, to answer in advance those who might be tempted to doubt the facts I have just set out: it is that M. le comte d'Argental, whose testimony is worth a demonstration, and who, as is known, received in his childhood the same education as Mlle Aïssé, has confirmed to me the truth of all that I have just told you. Signed: Villars."
 
-## H. Verses sent to Aïssé with a bottle of ratafia "for the stomach", 1752
+## H. Verses sent to Aïssé with a bottle of ratafia "for the stomach", 1732
 
 *Go, carry in her blood the subtlest flame;*
 *change into ardent desires the ice of her heart;*
 *and let her feel the heat*
 *of the fire that burns in my soul!*
 
-The editor adds: "These verses are by Voltaire, according to Cideville" (Voltaire, Beuchot ed., XIV, 341). *(1752 is nineteen years after Aïssé's death in 1733 by the record in (I): the date, as printed, cannot be right for this lady. I do not know the explanation.)*
+The editor adds: "These verses are by Voltaire, according to Cideville" (Voltaire, Beuchot ed., XIV, 341). *(The OCR had read the date as 1752, which made no sense for a woman dead in 1733; the print has **1732**, a year before her death, so there is no puzzle.)*
 
 ## I. Death of Aïssé (parish register of Saint-Roch, 1733, "Du 14 mars")
 
 "Charlotte-Elisabeth Aïssé, unmarried woman, aged about forty, died yesterday in the rue Neuve-Saint-Augustin, in this parish, was buried in this church in the vault of the chapel of Saint-Augustin belonging to M. de Ferriol. Present, messire Antoine Ferriol de Pont-de-Veyle, ordinary reader of His Majesty's chamber, messire Charles-Augustin Ferriol d'Argental, councillor at the Parlement, both living in the said street and parish. Signed: Ferriol de Pont-de-Veyle, Ferriol d'Argental, Contrastin, curate."
 
-*(OCR reads "Du U mars": I take it as "Du 14 mars", which fits "décédée hier" (the 13th). Not image-checked. The "about forty" is the record's guess at her age.)*
+*(The print reads "Du 14 mars", which fits "décédée hier" (the 13th). The signature is "Contrastin, vicaire" (a parish curate/vicar). The "about forty" is the record's guess at her age.)*
 
 ## J. Célénie's marriage (from Saint-Allais, *Nobiliaire universel de France*, XVII, 402)
 
@@ -89,9 +89,9 @@ The editor calls it "the letter entire, and truly maternal, of the Chevalier to 
 
 ## M. Mme de Créquy to Jean-Jacques Rousseau, "Thursday" (January 1761) (unpublished)
 
-"One cannot be more sensible of the attention and remembrance of the editor; but one cannot be less disposed to refresh his mind. Our dear chevalier d'Aydie is dead, in Périgord. We had had news of him on Saturday and Wednesday, eight days ago. His brother announced the event to my uncle without any preparation. My uncle, crushed, told me of our misfortune for half an hour, and shut himself up. On Monday the fever took him, with three chills in twenty-four hours and all the symptoms. Judge of my state. At last a frightful sweat has put out the fever without help; but he had a little agitation this night. I am like a blind man who has lost his stick. I put off to a happier time thanking you and speaking to you of yourself: for today I have only myself in my head."
+"One cannot be more sensible of the attention and remembrance of the editor; but one cannot be less disposed to divert his mind. Our dear chevalier d'Aydie is dead, in Périgord. We had had news of him on Saturday and Wednesday, eight days ago. His brother announced the event to my uncle without any preparation. My uncle, crushed, spun out our misfortune to me for half an hour, and shut himself up. On Monday the fever took him, with three chills in twenty-four hours and all the symptoms. Judge of my state. At last a frightful sweat has put out the fever without help; but he had a little agitation this night. I am like a blind man who has lost his stick. I put off to a happier time thanking you and speaking to you of yourself: for today I have only myself in my head."
 
-Editor: it was Rousseau who wrote the words "ce jeudi" and the dates in parentheses after the note; "the letter is evidently of 1761, since it was that year that the *Letters of Julie* were published, of which Rousseau gave himself out only as the editor. The chevalier d'Aydie therefore died in the last days of 1760, or at the latest in the first of 1761." Her "uncle" is the bailli de Froulay.
+Editor: the editor introduces it as confirming Voltaire's letter on the date in question, and says "it was J.-J. Rousseau who put after the words *ce jeudi* those one finds here in parentheses" (that is, "janvier 1761"); "the letter is evidently of 1761, since it was that year that the *Letters of Julie* were published, of which Rousseau gave himself out only as the editor. The chevalier d'Aydie therefore died in the last days of 1760, or at the latest in the first of 1761." Her "uncle" is the bailli de Froulay.
 
 ---
 
@@ -99,6 +99,6 @@ Editor: it was Rousseau who wrote the words "ce jeudi" and the dates in parenthe
 
 - **What changes about the book.** In 031 (the 1733 confession) Aïssé writes of "the poor little one": "she has a friend and protector who loves her tenderly." This appendix shows who that friend was: the chevalier, writing to the girl as his "little one", "my child", promising to love her all his life and sending her her mother's portrait. Eight years after Aïssé's death. I did not expect to find the sentence that answers her last letter.
 - **G (Villars) is the first review the letters got**, and it's a protest: the 1787 editor invented "false anecdotes" and made Aïssé "ungrateful and wicked"; Mme de Ferriol, "whom everyone esteemed", is slandered. The witness is d'Argental, Mme de Ferriol's son, who, the writer says, was educated with Aïssé. Against it: the letters themselves (001–031), Aïssé's own words about Mme de Ferriol, and (F), which shows only that Ferriol could not have been Aïssé's seducer *before 1711*; it does not touch what the letters say about Mme de Ferriol. I record the protest as the other party's account, not as a refutation.
-- **Dates I cannot reconcile:** (H)'s "1752" ratafia verses for a woman dead in 1733; the *Letters of Julie* (Rousseau's *Julie*, published early 1761) as the editor's proof for M. The latter I accept (it is the editor's argument and plausible); the former I flag.
+- **Dates:** (H)'s verses are 1732 in the print (an earlier OCR reading of 1752 was wrong); the *Letters of Julie* (Rousseau's *Julie*, published early 1761) as the editor's proof for M, which I accept (it is the editor's argument and plausible).
 - **Names:** Boisseuil, Bouillien, Contrastin (OCR "Coxtrastin"), Rassa, Meinard, Belin, Gesson as printed; OCR variants unresolved ("Dombes/Bombes" cases appear elsewhere).
-- Not checked against images: pp. 63–76 (E–K opening), p.79 (M).
+- All pages now checked against images.

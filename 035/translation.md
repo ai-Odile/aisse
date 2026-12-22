@@ -2,7 +2,7 @@
 
 **Source:** Sainte-Beuve, "Mademoiselle Aïssé" (Notice), in *Lettres de Mademoiselle Aïssé*, 1853 Paris ed. (Dentu, ed. J. Ravenel; archive.org `lettresdemademoi00assc`; for these pages leaf n = printed page + 11). Passages: pp. 25–26 (where Aïssé met Aydie, at du Deffand's), pp. 32–35 (du Deffand's *Portrait of the chevalier d'Aydie*, with Sainte-Beuve's footnotes on its two versions), pp. 42–46 (Parabère, Tencin, and du Deffand's "ennui").
 
-**Checking:** page images compared for pp. 34, 43, 44 and 45. Everything else (pp. 25–26, 32–33, 35, 42, 46) is **OCR only**. This is Sainte-Beuve's essay, not a document: it is an 1850s critic's view of a 1720s story, and its sources are Aïssé's letters (my 025–031 and earlier), du Deffand's *Correspondance* (1809), and a manuscript copy of the Portrait from Aydie's own papers that Sainte-Beuve says he was shown.
+**Checking:** page images compared for pp. 34, 35 (the end of the portrait, compared in a later pass: no errors), 43, 44 and 45. Everything else (pp. 25–26, 32–33, 42, 46) is **OCR only** (p. 42 was viewed in passing, for 037, but its text is not part of this piece beyond the last words). This is Sainte-Beuve's essay, not a document: it is an 1850s critic's view of a 1720s story, and its sources are Aïssé's letters (my 025–031 and earlier), du Deffand's *Correspondance* (1809), and a manuscript copy of the Portrait from Aydie's own papers that Sainte-Beuve says he was shown.
 
 **What I did not translate:** the rest of the Notice (Aïssé's life and Voltaire, pp. 3–24, 36–41, 46–62).
 

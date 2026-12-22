@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXVI, pp. 131–133. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed heading: "De Paris, mars 1730."
 
-**Checking:** p.132 compared with the image; the OCR agrees with it. pp.131 and 133 are OCR only.
+**Checking:** pp.131, 132 and 133 all compared with the page images (p.132 earlier; pp.131 and 133 now). The whole letter is image-checked; no corrections were needed.
 
 **Why it is here:** the sickroom and the news side by side: a dying friend, a massacre in Louisiana, and her half-share in a company that frightens her more than the massacre.
 

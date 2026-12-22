@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXVIII, pp. 139–140. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed heading: "De Paris, 1731" (no month).
 
-**Checking:** p.140 compared with the image; the OCR agrees. p.139 is OCR only.
+**Checking:** pp.139 and 140 both compared with the page images (p.140 earlier; p.139 now). The whole letter is image-checked; no corrections were needed.
 
 **Why it is here:** a short letter, mostly a sick woman's thanks, then three sentences of other people's disgrace told with no sympathy at all.
 

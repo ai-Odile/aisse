@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXVII, pp. 134–139. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed heading: "Décembre 1730" (the OCR reads "iy3o"; 1730 is the likely reading).
 
-**Checking:** p.137 compared with the image; the OCR agrees with it. The other pages are OCR only.
+**Checking:** pp.134-139 all compared with the page images (p.137 earlier; pp.134, 135, 136, 138 and 139 now). The whole letter is image-checked; no corrections were needed.
 
 **Why it is here:** she reports on her money first, then on a quarrel she will not reopen (Mme de Tencin), then on a city quarrelling over miracles and over two opera singers.
 

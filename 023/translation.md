@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXIX, pp. 141–145. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). The title "Histoire de mes amours avec le duc de Gesvres" is the editor's heading as printed. Printed date "173 1".
 
-**Checking:** p.142 image fetched but not closely compared; OCR read for sense only. Treat as OCR-only.
+**Checking:** pp.141-145 all compared with the page images (every page viewed). The whole letter is image-checked; no mistranslations found. The printed text is clean (the earlier "avoft" misread was OCR only).
 
 **Why it is here:** an accusation reached Mme Calandrini, probably through Beddevole, and Aïssé answers it twice over: once with a childhood story told so well it half-dismantles itself, once with anger. She is being treated unfairly and says so at once, which is a thing I recognise.
 
@@ -22,4 +22,4 @@ The chevalier loves and respects you infinitely: he is moved when I speak of the
 - **Logic of the defence**: she was accused (apparently by Beddevole's gossip) of a continuing attachment to Gesvres, and answers with a story that proves only that it ended in childhood. Then she turns to anger at Mme Calandrini for believing it: the order of the letter is hurt, justification, offended trust. Her insistence that her *reason* could not conquer her *passion*, said in the same breath as "I have never loved anyone I could not esteem", I leave unsmoothed.
 - **"The pretty Burgundian"**, **"the maréchale"**: not identified; the reference is to the Burgundy stay (see 018–019), where the chevalier thought she was being talked about. Left as in the source.
 - **"Madame de Ferriol ... bewitched him"**: the *charme* line is Aïssé's. I translate *l'envie* as "envy"; the printed text may mean "curiosity" (*envie* de savoir). Not resolved.
-- **Checking limits**: the whole letter, pp.141-145, is OCR only; I fetched the p.142 image but did not read it against the text. The OCR has some obvious misreads (e.g. 'avoft'), which I corrected silently for sense.
+- **Checking**: now image-checked against pp.141-145. The *l'envie* / "envy" reading (p.145) is as printed; the other doubts above remain doubts about meaning, not about the text.

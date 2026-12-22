@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXIII, pp. 121–123. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed heading: "De Pont-de-Veyle, novembre 1729."
 
-**Checking:** OCR only; not compared with the images.
+**Checking:** pp.121 (the opening lines), 122 and 123 compared with the page images: no errors found; the translation matches the print. All three pages are image-checked.
 
 **Why it is here:** a short letter in which the hurt shows as a joke: she tells Mme Calandrini not to send her husband compliments because "you always have a little jealousy".
 

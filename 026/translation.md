@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXXII, pp. 155–157. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed date "Paris, novembre 1732". Addressee Mme Calandrini.
 
-**Checking:** p.156 compared with the page image (matches the OCR; the printed "[mort" bracket is a typesetting flaw). Pp.155 and 157 are OCR only.
+**Checking:** pp.155, 156 and 157 all compared with the page images (the printed "[mort" bracket on p.156 is a typesetting flaw). No corrections needed to the English. One caution: on p.155 the French says "l'état de douleur et de crainte où l'on est" (impersonal "one"); "he" in my English is my reading of who is meant.
 
 **Why it is here:** she is very ill and half-writing her will in her head, and what she describes is a man who cannot stop giving. The French never names him. It reads as the chevalier d'Aydie; that is my reading, not the text's.
 

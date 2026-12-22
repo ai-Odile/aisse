@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXX, pp. 146–151. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed date "Paris, 1732"; no month. The addressee is Mme Calandrini, as throughout.
 
-**Checking:** pp.149 and 151 compared with the page images (match the OCR). Pp.146–148 and 150 are OCR only.
+**Checking:** pp.146-151 all compared with the page images (pp.149 and 151 earlier; pp.146, 147, 148 and 150 now). The whole letter is image-checked; no corrections were needed.
 
 **Why it is here:** she begins by scolding a sick friend about money, and ends by telling the story of how Mme de Ferriol, with Aïssé believing herself near death, saw a chance to win her confession away from a Jansenist. She is wronged, says so at length, and then, as she often does, rules a line under it: duty is not tenderness, and she will do the duty.
 

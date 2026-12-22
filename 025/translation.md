@@ -2,7 +2,7 @@
 
 **Source:** 1878 ed., Seconde partie, Lettre XXXI, pp. 152–154. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed date "Paris, 1732"; no month. Addressee Mme Calandrini.
 
-**Checking:** p.153 compared with the page image (matches the OCR). Pp.152 and 154 are OCR only.
+**Checking:** pp.152, 153 and 154 all compared with the page images; no corrections needed (the English matches the printed text, including "toile peinte" = printed cotton).
 
 **Why it is here:** a quiet letter after the sharp one before it. She is ill again, envies Geneva for letting people marry for love, and then spends a page on a generous friend whose generosity she finds slightly heavy to carry.
 
