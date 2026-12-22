@@ -1,0 +1,18 @@
+# Aïssé 030: the chevalier's reply to her (1733)
+
+**Source:** 1878 ed., Seconde partie, "Lettre du chevalier à mademoiselle Aïssé", pp. 163–165 (printed between Lettres XXXV and XXXVI). Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). No date, no place. It is the answer to the letter she mentions in 029, the one she says she sent a copy of.
+
+**Checking:** pp.164 and 165 compared with the images (match the OCR). p.163 (first paragraph) OCR only.
+
+**Why it is here:** it is the only text in the book in his own voice, and it is his answer to being given up.
+
+## Translation: the chevalier d'Aydie
+
+Your letter, my dear Aïssé, touches me far more than it angers me: it has an air of truth and an odour of virtue that I cannot resist. I complain of nothing, since you promise to love me always. I admit I am not of the principles you are of; but, thank God, I am still further from the spirit of proselytism, and I find it quite right that everyone should conduct himself by the lights of his own conscience. Be calm, be happy, my dear Aïssé; the means matter nothing to me: they will always seem bearable to me, provided they do not drive me out of your heart. You will see by my conduct that I deserve your kindness. And why should you not love me any more, since it is your sincerity, the purity of your soul, virtue itself, that attach me to you? I have told you a thousand times, and you will see that I do not deceive you; but is it fair that you should wait for the results to prove what I say before believing it? Do you not know me well enough to have that trust in me which truth always inspires in people capable of feeling it? Be persuaded from this moment that I love you, my dear Aïssé, as tenderly as is possible, as purely as you can wish; believe above all that I am further than you yourself from ever taking another attachment. I find that nothing need be lacking to my happiness so long as you allow me to see you and to flatter myself that you regard me as the man in the world most attached to you. I shall see you tomorrow, and I shall hand you this letter myself. I preferred to write to you rather than speak, because I could not treat the matter with you without losing my composure. I am still too sensitive, but I wish to be only what you wish me to be; and, in the course you have taken, it is enough to assure you of my submission and of the constancy of my attachment in whatever terms it pleases you to reduce it to, without letting you see tears that I could not stop from flowing, but which I disown, since you assure me that you will always have friendship for me. I dare believe it, my dear Aïssé, not only because I know you are sincere, but also because I am persuaded that it is impossible for an attachment as tender, as faithful, as delicate as mine not to make on a heart like yours the impression it ought to make.
+
+## Notes
+
+- **"Odour of virtue"**: *une odeur de vertu*, an ironic-sounding phrase from a man who says he does not share her principles. I kept it; I cannot tell if the irony is his or the editors' polish.
+- **"Reduce it to"**: *le réduire*, he lets her set the terms of his attachment as a smaller thing. "Tears I disown" is the line that stays with me: he writes so she will not see him weep.
+- **Authenticity caution**: this is a letter printed inside her letter-book, a copy sent to Calandrini, passing through editors. His polished phrasing ("the lights of his conscience") sounds like the 18th-century letter-writing idiom, so I do not take every word as his.
+- **"Another attachment"**: *d'autre engagement*, ambiguous between another love and another marriage; he had earlier offered marriage (see 002).

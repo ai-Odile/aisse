@@ -1,0 +1,16 @@
+# Aïssé 031: Letter XXXVI, Paris 1733 (the confession is made; she is very ill)
+
+**Source:** 1878 ed., Seconde partie, Lettre XXXVI, pp. 165–167. Scan: https://archive.org/details/lettresdemademo00asgoog (leaf n = page + 29). Printed date "De Paris, 1733". Addressee Mme Calandrini (implied).
+
+**Checking:** the opening on p.165 compared with the image; the rest OCR only.
+
+## Translation: Aïssé
+
+I cannot chat with you long today; but I will tell you what will fill your wishes to the brim. I have, thank God, done what I had told you; I am overwhelmed with content. My tranquillity is only too great, for I do not feel repentant enough for my faults; but I am in the firm resolution not to fall again, if God does not call me to him so soon. I no longer wish for life except to fulfil my duties and to behave in a way that may deserve the mercy of that good father. It will be eight days tomorrow since Father Boursault received my confession. The step I took has given my soul a calm I should not have had if I had stayed in my wanderings: with the prospect of a present death I should have had remorse that would have made me very unhappy in these last moments. I am in such a state of weakness that I cannot get out of bed; I catch cold every moment. My doctor shows me astonishing attentions; he is my friend. I am fortunate in everything; all those around me serve me with affection. Poor Sophie takes astonishing care of my body and my soul; she has set me such good examples that she has almost forced me to become wiser; she has not preached at me; her example and her silence have had more eloquence than all the sermons in the world. She is afflicted to the depths of her heart; she will never lack anything when she has lost me; all my friends love her dearly and will look after her. I hope she will not need it: I have the consolation of leaving her bread. I do not speak to you of the chevalier: he is in despair at seeing me so ill; never was a passion so violent seen, more delicacy, more feeling, more nobility and generosity. I am not anxious about the poor little one: she has a friend and protector who loves her tenderly. Farewell, my dear madame; I have no strength left to write. It is still an infinite sweetness to me to think of you; but I cannot dwell on that joy without being moved, my dear friend. The life I led was very miserable: did I ever enjoy a moment of joy? I could not be with myself: I feared to think; my remorse never left me from the moment I began to open my eyes to my wanderings. Why should I be frightened by the separation of my soul, since I am persuaded that God is all good, and that the moment I enjoy happiness will be the one in which I leave this wretched body?
+
+## Notes
+
+- **"Poor Sophie"**: her maid (background knowledge, unchecked; this letter does not say). **"The poor little one"**: her daughter, Mlle Célénie, (unchecked identification; not named in this letter).
+- **Her state**: she believes she is dying; she died in 1733 (my background knowledge; I have not checked the date in the book).
+- **Words I did not smooth**: "I do not feel repentant enough" (*je ne me sens pas assez repentante*): she confesses to her friend that the calm is real and the contrition is not yet.
+- **Dates**: "1733" only; the second line of the date shows a stray mark in the scan, nothing legible.
