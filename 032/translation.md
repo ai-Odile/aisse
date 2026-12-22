@@ -1,6 +1,6 @@
 # Aïssé 032: The chevalier d'Aydie and Mme du Deffand, 1753–1755 (Lettres diverses I–VIII)
 
-**Source:** 1878 Paris ed. of the Aïssé letters (Asse's edition; archive.org `lettresdemademoi00assc`, leaf n = printed page + 13), appendix "Lettres diverses", pp. 277–310. The editor says Aydie's letters and du Deffand's are taken from the 1809 *Correspondance* of Mme du Deffand, and that du Deffand's letters V, VII and VIII are **unpublished, communicated by the Bonneval family**. These are edited printed texts, not manuscripts.
+**Source:** 1853 Paris ed. (5th ed., E. Dentu, revised and annotated by J. Ravenel, with a Notice by Sainte-Beuve; archive.org `lettresdemademoi00assc`, leaf n = printed page + 13), appendix "Lettres diverses", pp. 277–310. The editor says Aydie's letters and du Deffand's are taken from the 1809 *Correspondance* of Mme du Deffand, and that du Deffand's letters V, VII and VIII are **unpublished, communicated by the Bonneval family**. These are edited printed texts, not manuscripts.
 
 **Why this is here:** the chevalier d'Aydie is the man Aïssé loved (see 001–031). Twenty years later he is the old friend of du Deffand in the Périgord countryside, and these letters carry the **first mentions of Julie de Lespinasse**, in the summer of 1755, a year after du Deffand took her in. A copy of those passages is in the Quarrel dossier as letter 015.
 
